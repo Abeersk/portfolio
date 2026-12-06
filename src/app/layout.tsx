@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import {Footer} from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { PortfolioUpdateModal } from "@/components/PortfolioUpdateModal";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -33,6 +34,7 @@ export default function RootLayout({
         <Header/>
         {children}
         <Footer/>
+        <PortfolioUpdateModal />
       </body>
     </html>
   );

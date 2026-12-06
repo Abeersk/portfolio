@@ -49,3 +49,84 @@
     transform: translateY(0);
   }
 }
+
+@layer utilities {
+  .animate-modal-overlay {
+    animation: modalOverlayIn 0.25s ease-out both;
+  }
+
+  .animate-modal-overlay-out {
+    animation: modalOverlayOut 0.2s ease-in both;
+  }
+
+  .animate-modal-content {
+    animation: modalContentIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-modal-content-out {
+    animation: modalContentOut 0.2s ease-in both;
+  }
+
+  .animate-progress-shimmer {
+    animation: progressShimmer 2.6s ease-in-out infinite;
+  }
+}
+
+@keyframes modalOverlayIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalOverlayOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes modalContentIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modalContentOut {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+
+@keyframes progressShimmer {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(400%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-overlay,
+  .animate-modal-overlay-out,
+  .animate-modal-content,
+  .animate-modal-content-out,
+  .animate-progress-shimmer {
+    animation: none !important;
+  }
+}

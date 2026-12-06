@@ -4,7 +4,8 @@ import Image from "next/image";
 import proj1 from "@/assets/e-commerce.png"
 import proj2 from "@/assets/portfolio.png"
 import proj3 from "@/assets/fb_clone.png"
-
+import proj4 from "@/assets/book-pai.png"
+import proj5 from "@/assets/sms.png"
 const projects = [
   {
     title: "E-Commerce Store",
@@ -26,6 +27,22 @@ const projects = [
     description:"This project allowed me to replicate a real-world UI while sharpening my front-end development and responsive design skills.",
     github:"https://github.com/Abeersk/Facebook_login_page_clone",
     demo:"https://facebook-login-page-clone-rosy.vercel.app/"
+
+  },
+  {
+    title:"Physical AI & Humanoid Robotics",
+    image:proj4,
+    description:"This project demonstrates my ability to integrate AI systems into real-world applications by building a documentation platform with an embedded RAG chatbot for intelligent query handling. ",
+    github:"https://github.com/Abeersk/Book-PAI",
+    demo:"https://book-pai.vercel.app/"
+
+  },
+  {
+    title:"Physical AI & Humanoid Robotics",
+    image:proj5,
+    description:"This project demonstrates my ability to integrate AI systems into real-world applications by building a documentation platform with an embedded RAG chatbot for intelligent query handling. ",
+    github:"https://github.com/Abeersk/School_Management_System",
+    demo:"https://school-management-system-lilac-delta.vercel.app/"
 
   },
 ];
